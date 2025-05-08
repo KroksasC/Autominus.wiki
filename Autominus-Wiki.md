@@ -34,6 +34,8 @@ Tuomet nustatykite Autominus.Server kaip Startup Project ir kompiliuokite. Jeigu
 * React-Leaflet: `npm install react-leaflet@^5.0.0`
 * SweetAlert2: `npm install sweetalert2@^11.0.0`
 
+Galiausiai nueikite į https://localhost:55103/ ir svetainė turėtų veikti.
+
 # Registracija ir prisijungimas
 # Paskyros nustatymai
 # Skelbimo peržiūra
