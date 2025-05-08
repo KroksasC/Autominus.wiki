@@ -116,5 +116,34 @@ Taip pat svarbu paminėti, kad metus galima pasirinkti tokius, kuomet vyko autmo
 Norint ištrinti skelbimą, reikia prisijungti į savo paskyrą ir pasirinkti ištrinamą skelbimą. Skelbime prie automobilio pavadinimo yra raudonas mygtukas. Jį paspaudus, yra išmetama patvirtinimo lentelė, kurioje dar galite nutraukti ištrynimą. Tačiau paspaudus "Ištrinti", jūsų skelbimas bus ištrintas.
 
 # Filtravimas
+
+Norint išfiltruoti skelbimus, spauskite viršutiniame kairiajame kampe esantį mygtuką, Atsidarius langui galite nurodyti savo norimus duomenis:
+
+* Markę
+* Modelį
+* Metų diapazoną
+* Kuro tipą
+* Pavarų dėžę
+* Variklio galios diapazoną
+* Durų skaičiaus diapazoną
+* Sėdimų vietų skaičiaus diapazoną
+* Kėbulo tipą
+* Spalvą
+* Būklę
+* Daužtumą
+* Kainos diapazoną
+
+Paspaudus „Taikyti filtrus", lentelė užsidaro ir matomi tik filtrus atitinkantys skelbimai. Norint išvalyti filtrus, vėl atidarykit šia lentelę ir paspauskite „Išvalyti filtrus".
+
 # Rūšiavimas
+
+Norint rūšiuoti skelbimus, spauskite viršutiniame kairiajame kampe esantį mygtuką, Atsidarius langui galite pasirinkti norimą rūšiavimą:
+
+* Pagal kainą
+* Pagal sukūrimo datą
+* Pagal markę
+* Pagal metus
+
+Paspaudus „Taikyti", lentelė užsidaro ir matomi pagal norimą rūšiavimą būdą surikiuoti duomenys. Kiekvieną rūšiavimą galiam vykdyti tiek žemėjančią, tiek didėjančia tvarka. Norint pašalinti rūšiavimą, vėl atidarykit šia lentelę ir paspauskite „Išvalyti rūšiavimą".
+
 # Paieška
