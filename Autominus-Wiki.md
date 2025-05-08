@@ -25,7 +25,14 @@ Svetainėje taip pat galite:
 
 Norint paleisti projektą, reikia nusiklonuoti jį:
 `git clone git@github.com:KroksasC/Autominus.git`
-Tuomet
+Tuomet nustatykite Autominus.Server kaip Startup Project ir kompiliuokite. Jeigu išmeta klaidas, instaliuokite šiuos paketus:
+
+* React and React DOM: `npm install react@19.0.0 react-dom@19.0.0`
+* React Router DOM: `npm install react-router-dom@6.0.0`
+* Supabase JS: `npm install @supabase/supabase-js@^2.0.0`
+* Leaflet: `npm install leaflet@^1.9.4`
+* React-Leaflet: `npm install react-leaflet@^5.0.0`
+* SweetAlert2: `npm install sweetalert2@^11.0.0`
 
 # Registracija ir prisijungimas
 # Paskyros nustatymai
