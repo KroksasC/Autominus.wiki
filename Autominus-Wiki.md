@@ -37,6 +37,8 @@ Tuomet nustatykite Autominus.Server kaip Startup Project ir kompiliuokite. Jeigu
 Galiausiai nueikite į https://localhost:55103/ ir svetainė turėtų veikti.
 
 # Registracija ir prisijungimas
+Norint prisijungti, spauskite viršutiniame dešiniajame kampe esantį mygtuką. Norint prisijungti, tiesiog įveskite savo paskyros duomenis. Norėdami prisiregistruoti, spauskite „Registruotis". Įveskitę tinkamą el. paštą (formatas - xxx@test.com) ir slaptažodį (formatas - Lab/xx , kur x - skaitmenys) 2 kartus. Paspaudus „Registruotis" turėtumėt matyti langą, kad prisiregistravote teisingai. Taip pat tiek prisijungimo, tiek registracijos languose galima paslėpti ir atslėpti slaptažodžius vedant. Prisijungimo lange galite paspausti „Prisiminti mane" ir įsiminti savo prisijungimo duomenis.
+
 # Paskyros nustatymai
 # Skelbimo peržiūra
 # Skelbimo įdėjimas, redagavimas ir validacija
