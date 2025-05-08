@@ -147,3 +147,17 @@ Norint rūšiuoti skelbimus, spauskite viršutiniame kairiajame kampe esantį my
 Paspaudus „Taikyti", lentelė užsidaro ir matomi pagal norimą rūšiavimą būdą surikiuoti duomenys. Kiekvieną rūšiavimą galiam vykdyti tiek žemėjančią, tiek didėjančia tvarka. Norint pašalinti rūšiavimą, vėl atidarykit šia lentelę ir paspauskite „Išvalyti rūšiavimą".
 
 # Paieška
+
+Paieška veikia paprastai - yra tikrinama ar skelbimo duomenys sutampa su paieškos duomenimis. Tikrinami duomenys:
+
+* Markė
+* Modelis
+* Aprašymas
+* Spalva
+* VIN numeris
+* Kuro tipas
+* Kėbulo tipas
+* Būklė
+* Varantieji ratai
+* Registracijos numeris
+* Metai
