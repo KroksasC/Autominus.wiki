@@ -20,3 +20,13 @@ Svetainėje taip pat galite:
 * Benas Subačius
 * Faustas Ringaitis
 * Ignas Onaitis
+
+# Svetainės paleidimas
+# Registracija ir prisijungimas
+# Paskyros nustatymai
+# Skelbimo peržiūra
+# Skelbimo įdėjimas, redagavimas ir validacija
+# Skelbimo ištrynimas
+# Filtravimas
+# Rūšiavimas
+# Paieška
