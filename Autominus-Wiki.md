@@ -51,6 +51,33 @@ Paspaudę ant viršutiniame dešiniajame kampe esančio mygtuko, matyysite savo 
 Taip pat galite atsijungti nuo paskyros bei visam laikui panaikinti paskyrą.
 
 # Skelbimo peržiūra
+
+Paspaudus ant skelbimo kortelės galite matyti visą informaciją apie automobilį bei pardavėją. Skelbime matysite tik tuos duomenis, kuriuos nusprendė pateikti pardavėjas. Gali būti rodomi šie duomenys:
+
+* Markė, modelis ir metai
+* Kaina
+* Pavarų dėžė
+* Kuro tipas
+* Variklis (galia ir tūris)
+* Autobmobilio būklė
+* Ar daužtas
+* Ar derinama kaina
+* Skelbimo įdėjimo data
+* Pardavėjo el. paštas
+* Rida
+* Varantieji ratai
+* Durų skaičius
+* Sėdimų vietų skaičius
+* Kėbulo tipas
+* Spalva
+* Registracijos numeris
+* Būklė
+* Tech. apžiūros galiojimo laikas
+* Aprašymas
+* VIN numeris
+
+Taip pat rodomos automobilio nuotraukos, žemėlapis su pažymėtu miestu, kuriame parduodamas autmobilis, ir kiti pardavėjo skelbimai, į kuriuos galima nueiti.
+
 # Skelbimo įdėjimas, redagavimas ir validacija
 # Skelbimo ištrynimas
 # Filtravimas
