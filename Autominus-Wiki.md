@@ -22,6 +22,10 @@ Svetainėje taip pat galite:
 * Ignas Onaitis
 
 # Svetainės paleidimas
+
+Norint paleisti projektą, reikia nusiklonuoti jį:
+`git clone git@github.com:KroksasC/Autominus.git`
+
 # Registracija ir prisijungimas
 # Paskyros nustatymai
 # Skelbimo peržiūra
