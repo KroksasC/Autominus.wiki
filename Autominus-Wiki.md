@@ -25,6 +25,7 @@ Svetainėje taip pat galite:
 
 Norint paleisti projektą, reikia nusiklonuoti jį:
 `git clone git@github.com:KroksasC/Autominus.git`
+Tuomet
 
 # Registracija ir prisijungimas
 # Paskyros nustatymai
