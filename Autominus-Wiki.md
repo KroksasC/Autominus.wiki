@@ -12,3 +12,11 @@ Svetainėje taip pat galite:
 * Filtruoti skelbimus pagal kainą, metus, kuro tipą ir pan.,
 
 * Rūšiuoti rezultatus pagal norimus parametrus – pavyzdžiui, nuo naujausių arba nuo pigiausių.
+
+# Projekto kūrėjai
+
+* Gustas Čemerka
+* Pijus Bataitis
+* Benas Subačius
+* Faustas Ringaitis
+* Ignas Onaitis
