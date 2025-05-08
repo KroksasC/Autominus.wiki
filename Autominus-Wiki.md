@@ -80,7 +80,7 @@ Taip pat rodomos automobilio nuotraukos, žemėlapis su pažymėtu miestu, kuria
 
 # Skelbimo įdėjimas, redagavimas ir validacija
 
-Tiek pridedant, tiek redaguojant skelbimą, yra atidaroma ta pati forma. Norint pridėti skelbimą, reikia būti prisijungus ir paspausti viršuje esantį + mygtuką. Norint redaguoti, reikia eiti į savo skelbimą ir paspausti šalia automobilio pavadinimo esančtį mėlyną mygtuką. Atidarus formą yra privalomi šie duomenys:
+Tiek pridedant, tiek redaguojant skelbimą, yra atidaroma ta pati forma. Norint pridėti skelbimą, reikia būti prisijungus prie savo paskyros ir paspausti viršuje esantį + mygtuką. Norint redaguoti, reikia eiti į savo skelbimą ir paspausti šalia automobilio pavadinimo esančtį mėlyną mygtuką. Atidarus formą yra privalomi šie duomenys:
 
 * Markė
 * Modelis
@@ -109,7 +109,12 @@ Jeigu nori, pardavėjas gali pridėti daugiau duomenų. Tačiau daugumai yra pri
 * Registracijos numeris - tarp 4 ir 10 simbolių.
 * Tech apžiūra - 5 metai atgal ir 5 metai į priekį
 
+Taip pat svarbu paminėti, kad metus galima pasirinkti tokius, kuomet vyko autmobilio markės gamyba. Daugumoj laukelių yra padaryti Dropdown listai, todėl pardavėjui pačiam vesti nieko nereikia. Užpildžius duomenis, galima spausti "Įkelti".
+
 # Skelbimo ištrynimas
+
+Norint ištrinti skelbimą, reikia prisijungti į savo paskyrą ir pasirinkti ištrinamą skelbimą. Skelbime prie automobilio pavadinimo yra raudonas mygtukas. Jį paspaudus, yra išmetama patvirtinimo lentelė, kurioje dar galite nutraukti ištrynimą. Tačiau paspaudus "Ištrinti", jūsų skelbimas bus ištrintas.
+
 # Filtravimas
 # Rūšiavimas
 # Paieška
