@@ -79,6 +79,36 @@ Paspaudus ant skelbimo kortelės galite matyti visą informaciją apie automobil
 Taip pat rodomos automobilio nuotraukos, žemėlapis su pažymėtu miestu, kuriame parduodamas autmobilis, ir kiti pardavėjo skelbimai, į kuriuos galima nueiti.
 
 # Skelbimo įdėjimas, redagavimas ir validacija
+
+Tiek pridedant, tiek redaguojant skelbimą, yra atidaroma ta pati forma. Norint pridėti skelbimą, reikia būti prisijungus ir paspausti viršuje esantį + mygtuką. Norint redaguoti, reikia eiti į savo skelbimą ir paspausti šalia automobilio pavadinimo esančtį mėlyną mygtuką. Atidarus formą yra privalomi šie duomenys:
+
+* Markė
+* Modelis
+* Metai
+* Kuro tipas
+* Pavarų dėžė
+* Variklio galia
+* Kėbulo tipas
+* Būklė
+* Daužtumas
+* Kaina
+* Ar kaina derinama
+* Miestas
+* Nuotraukos
+
+Jeigu nori, pardavėjas gali pridėti daugiau duomenų. Tačiau daugumai yra pridėta validacija:
+
+* Bent viena nuotrauka
+* Rida yra tarp 0 ir 1500000 km
+* Variklio tūris tarp 0,5 ir 10 l
+* Variklio galia tarp 15 ir 1500 kw
+* Durų skaičius tarp 2 ir 6
+* Sėdimų vietų skaičius tarp 1 ir 9
+* Kaina tarp 100 ir 1000000e
+* VIN numeris - 17 simbolių
+* Registracijos numeris - tarp 4 ir 10 simbolių.
+* Tech apžiūra - 5 metai atgal ir 5 metai į priekį
+
 # Skelbimo ištrynimas
 # Filtravimas
 # Rūšiavimas
