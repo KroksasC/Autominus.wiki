@@ -1,4 +1,4 @@
-Sveiki atvykę į mūsų projektą „Autominus“!
+# Sveiki atvykę į mūsų projektą „Autominus“!
 Tai internetinė svetainė, kurioje galite patogiai pirkti arba parduoti automobilius.
 
 Vos tik atidarę puslapį, iškart matysite visus pateiktus automobilių skelbimus. Kiekvienas skelbimas rodo pagrindinę informaciją apie automobilį. Jei paspausite ant pasirinkto skelbimo, pamatysite daugiau detalių – tiek apie patį automobilį, tiek apie jo pardavėją.
