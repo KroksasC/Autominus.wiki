@@ -13,6 +13,8 @@ Svetainėje taip pat galite:
 
 * Rūšiuoti rezultatus pagal norimus parametrus – pavyzdžiui, nuo naujausių arba nuo pigiausių.
 
+* Rodyti tik tuos skelbimus, kurie dar nėra peržiūrėti.
+
 # Projekto kūrėjai
 
 * Gustas Čemerka
@@ -48,7 +50,8 @@ Paspaudę ant viršutiniame dešiniajame kampe esančio mygtuko, matyysite savo 
 * Gatvę
 * Namo numerį
 
-Taip pat galite atsijungti nuo paskyros bei visam laikui panaikinti paskyrą.
+Taip pat galite atsijungti nuo paskyros bei visam laikui panaikinti paskyrą. Be to yra peržiūrų istorija, kurioje galima rasti tuos skelbimus, kuriuos
+galbūt vartotojas pamiršo įsiminti.
 
 # Skelbimo peržiūra
 
@@ -76,7 +79,7 @@ Paspaudus ant skelbimo kortelės galite matyti visą informaciją apie automobil
 * Aprašymas
 * VIN numeris
 
-Taip pat rodomos automobilio nuotraukos, žemėlapis su pažymėtu miestu, kuriame parduodamas autmobilis, ir kiti pardavėjo skelbimai, į kuriuos galima nueiti.
+Taip pat rodomos automobilio nuotraukos, žemėlapis su pažymėtu miestu, kuriame parduodamas autmobilis, ir kiti pardavėjo skelbimai, į kuriuos galima nueiti. Galima atidaryti galeriją ir peržiūrėti nuotraukas tokiu formatu.
 
 # Skelbimo įdėjimas, redagavimas ir validacija
 
@@ -161,3 +164,9 @@ Paieška veikia paprastai - yra tikrinama ar skelbimo duomenys sutampa su paieš
 * Varantieji ratai
 * Registracijos numeris
 * Metai
+
+# Įsiminimas
+
+Kiekvieną skelbimą vartotojui galima įsiminti. Norint tą padaryti, reikia paspausti juodą širdelę. Ji randas Home puslapyje and pačio skelbimo nuotraukos arba skelbimo peržiūros puslapyje prie automobilio pavadinimo.
+
+Įsimintus skelbimus galima rasti navigacijoje paspaudus juodą širdelę.
